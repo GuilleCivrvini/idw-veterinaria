@@ -1,0 +1,16 @@
+main {
+  min-height: 70vh;
+}
+
+main h1 {
+  color: #d63384;
+}
+
+main h2 {
+  color: #d63384;
+  margin: 1.5rem 0 1rem;
+}
+
+main p {
+  line-height: 1.6;
+}

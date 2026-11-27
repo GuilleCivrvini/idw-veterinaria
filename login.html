@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veterinaria La Mary - Gestión de Mascotas</title>
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="base.css" />
+
+    <script
+      defer
+      src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"
+    ></script>
+    <script defer src="./login.js"></script>
+  </head>
+  <body>
+    <header
+      class="text-white py-3"
+      style="background-color: var(--color-fondo)"
+    >
+      <input type="checkbox" id="navToggle" class="nav-toggle-check" />
+
+      <div
+        class="container-fluid px-4 d-flex align-items-center justify-content-between position-relative"
+      >
+        <div class="d-lg-none">
+          <label
+            for="navToggle"
+            class="nav-toggle-btn m-0"
+            style="cursor: pointer"
+          >
+            <span></span><span></span><span></span>
+          </label>
+        </div>
+
+        <h1
+          class="fs-3 fs-md-2 m-0 text-center flex-grow-1 text-white"
+          style="font-family: var(--font-titulos)"
+        >
+          Veterinaria La Mary
+        </h1>
+
+        <div class="d-lg-none" style="width: 30px"></div>
+
+        <nav class="d-none d-lg-block">
+          <ul class="nav-menu mb-0 d-flex gap-4 list-unstyled">
+            <li>
+              <a href="index.html" class="text-white text-decoration-none"
+                >Inicio</a
+              >
+            </li>
+            <li>
+              <a
+                href="institucional.html"
+                class="text-white text-decoration-none"
+                >Institucional</a
+              >
+            </li>
+            <li>
+              <a href="contacto.html" class="text-white text-decoration-none"
+                >Contacto</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="menu-desplegable-mobile d-lg-none">
+        <ul class="list-unstyled text-center m-0 py-3">
+          <li class="py-2">
+            <a href="index.html" class="text-white text-decoration-none fs-5"
+              >Inicio</a
+            >
+          </li>
+          <li class="py-2">
+            <a
+              href="institucional.html"
+              class="text-white text-decoration-none fs-5"
+              >Institucional</a
+            >
+          </li>
+          <li class="py-2">
+            <a href="contacto.html" class="text-white text-decoration-none fs-5"
+              >Contacto</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="d-flex justify-content-center align-items-center vh-100">
+      <form
+        id="form-sesion"
+        class="border p-4 rounded shadow-sm"
+        style="max-width: 400px; width: 100%"
+      >
+        <h3 class="mb-4 text-center">Iniciar Sesión</h3>
+
+        <div class="mb-3">
+          <label for="nombreUsuario" class="form-label"
+            >Nombre de Usuario</label
+          >
+          <input
+            type="text"
+            name="nombreUsuario"
+            class="form-control"
+            id="nombreUsuario"
+          />
+        </div>
+
+        <div class="mb-3">
+          <label for="contrasenia" class="form-label">Contraseña</label>
+          <input
+            type="password"
+            class="form-control"
+            id="contrasenia"
+            name="contrasenia"
+          />
+        </div>
+
+        <div id="mensajeError" class="text-danger mb-3 d-block"></div>
+
+        <button
+          id="botonIniciarSesion"
+          type="submit"
+          class="btn btn-primary w-100"
+        >
+          Iniciar Sesión
+        </button>
+      </form>
+    </main>
+
+    <footer>
+      <div class="d-flex gap-3 justify-content-center mt-2">
+        <img
+          src="assets/img/Icono facebook.png"
+          alt="Facebook de la peluquería"
+          width="32"
+          height="32"
+        />
+        <p>@La_maryVeterinaria</p>
+        <img
+          src="assets/img/icono isntagram.png"
+          alt="Instagram de la peluquería"
+          width="32"
+          height="32"
+        />
+        <p>@Vet.Lamary</p>
+      </div>
+      <p>&copy; 2026 - Trabajo Final Integrador</p>
+    </footer>
+  </body>
+</html>

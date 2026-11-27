@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <title>Veterinaria La Mary - Inicio</title>
+    <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="./index.css" />
+    <script defer src="./sesion.js"></script>
+    <script defer src="./header.js"></script>
+  </head>
+  <body>
+    <header
+      class="text-white py-3"
+      style="background-color: var(--color-fondo)"
+    >
+      <input type="checkbox" id="navToggle" class="nav-toggle-check" />
+
+      <div
+        class="container-fluid px-4 d-flex align-items-center justify-content-between position-relative"
+      >
+        <div class="d-lg-none">
+          <label
+            for="navToggle"
+            class="nav-toggle-btn m-0"
+            style="cursor: pointer"
+          >
+            <span></span><span></span><span></span>
+          </label>
+        </div>
+
+        <h1
+          class="fs-3 fs-md-2 m-0 text-center flex-grow-1 text-white"
+          style="font-family: var(--font-titulos)"
+        >
+          Veterinaria La Mary
+        </h1>
+
+        <div class="d-lg-none" style="width: 30px"></div>
+
+        <nav class="navegacion d-none d-lg-block">
+          <ul class="nav-menu menu-principal mb-0 d-flex gap-4 list-unstyled">
+            <li>
+              <a href="index.html" class="text-white text-decoration-none"
+                >Inicio</a
+              >
+            </li>
+            <li>
+              <a
+                href="institucional.html"
+                class="text-white text-decoration-none"
+                >Institucional</a
+              >
+            </li>
+            <li>
+              <a href="contacto.html" class="text-white text-decoration-none"
+                >Contacto</a
+              >
+            </li>
+            <li id="link-login">
+              <a href="login.html" class="btn btn-primary btn-md"
+                >Iniciar Sesión</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="d-lg-none" id="menu-desplegable-mobile">
+        <ul class="nav-menu menu-movil list-unstyled text-center m-0 py-3">
+          <li class="py-2">
+            <a href="index.html" class="text-white text-decoration-none fs-5"
+              >Inicio</a
+            >
+          </li>
+          <li class="py-2">
+            <a
+              href="institucional.html"
+              class="text-white text-decoration-none fs-5"
+              >Institucional</a
+            >
+          </li>
+          <li class="py-2">
+            <a href="contacto.html" class="text-white text-decoration-none fs-5"
+              >Contacto</a
+            >
+          </li>
+          <li id="link-login-movil" class="py-2">
+            <a href="login.html" class="btn btn-primary btn-md"
+              >Iniciar Sesion</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <p class="fs-5 fw-medium lh-base mb-4">
+        Cuidamos la salud de tus mascotas con profesionalismo y cariño. Conocé a
+        nuestro equipo de veterinarios y especialistas.
+      </p>
+      <div class="imagenes-inicio">
+        <img
+          src="assets/img/imagen_veterinaria.png"
+          alt="Veterinaria La Mary"
+        />
+        <img
+          src="assets/img/perro_veterinario.jpg"
+          alt="Perro en consulta veterinaria"
+        />
+      </div>
+      <h2>Nuestros profesionales</h2>
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card">
+              <img
+                src="assets/img/doctora 1.png"
+                class="card-img-top"
+                alt="Doctora Emma Chicco"
+              />
+              <div class="card-body h-100">
+                <h3 class="card-title">Dra. Emma Chicco</h3>
+                <p class="card-text">Clínica general</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card h-100">
+              <img
+                src="assets/img/veterinario2.png"
+                class="card-img-top"
+                alt="Doctor 2"
+              />
+              <div class="card-body">
+                <h3>Dr. Amir Vilches</h3>
+                <p card="card-text">Cirugia</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card h-100">
+              <img
+                src="assets/img/Veterinario3.jpg"
+                class="card-img-top"
+                alt="Doctor 3"
+              />
+              <div class="card-body">
+                <h3>Dr. Matias Vera</h3>
+                <p class="card-text">Cirugia</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h2>Otros servicios</h2>
+      <div class="container mb-4 p-2">
+        <div class="row g-5">
+          <div class="col-12">
+            <div class="card">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img
+                    src="assets/img/peluqueria canina.png"
+                    class="img-fluid rounded-start h-100 w-100 object-fit-cover"
+                    alt="Peluquería para mascotas"
+                  />
+                </div>
+                <div class="col-md-8">
+                  <div
+                    class="card-body h-100 d-flex flex-column justify-content-center"
+                  >
+                    <h3 class="card-title">🐾Peluquería🐾</h3>
+                    <p class="card-text">
+                      Baño, corte y cuidado estético para que tu mascota luzca
+                      siempre impecable.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="d-flex gap-3 justify-content-center mt-2">
+        <img
+          src="assets/img/Icono facebook.png"
+          alt="Facebook de la peluquería"
+          width="32"
+          height="32"
+        />
+        <p>@La_maryVeterinaria</p>
+        <img
+          src="assets/img/icono isntagram.png"
+          alt="Instagram de la peluquería"
+          width="32"
+          height="32"
+        />
+        <p>@Vet.Lamary</p>
+      </div>
+      <p>&copy; 2026 - Trabajo Final Integrador</p>
+    </footer>
+  </body>
+</html>

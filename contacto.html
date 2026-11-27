@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <title>Veterinaria La Mary - Contacto</title>
+    <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="./contacto.css" />
+    <script defer src="./sesion.js"></script>
+    <script defer src="./header.js"></script>
+  </head>
+  <body>
+    <header
+      class="text-white py-3"
+      style="background-color: var(--color-fondo)"
+    >
+      <input type="checkbox" id="navToggle" class="nav-toggle-check" />
+
+      <div
+        class="container-fluid px-4 d-flex align-items-center justify-content-between position-relative"
+      >
+        <div class="d-lg-none">
+          <label
+            for="navToggle"
+            class="nav-toggle-btn m-0"
+            style="cursor: pointer"
+          >
+            <span></span><span></span><span></span>
+          </label>
+        </div>
+
+        <h1
+          class="fs-3 fs-md-2 m-0 text-center flex-grow-1 text-white"
+          style="font-family: var(--font-titulos)"
+        >
+          Veterinaria La Mary
+        </h1>
+
+        <div class="d-lg-none" style="width: 30px"></div>
+
+        <nav class="navegacion d-none d-lg-block">
+          <ul class="nav-menu menu-principal mb-0 d-flex gap-4 list-unstyled">
+            <li>
+              <a href="index.html" class="text-white text-decoration-none"
+                >Inicio</a
+              >
+            </li>
+            <li>
+              <a
+                href="institucional.html"
+                class="text-white text-decoration-none"
+                >Institucional</a
+              >
+            </li>
+            <li>
+              <a href="contacto.html" class="text-white text-decoration-none"
+                >Contacto</a
+              >
+            </li>
+            <li id="link-login">
+              <a href="login.html" class="btn btn-primary btn-md"
+                >Iniciar Sesión</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="d-lg-none" id="menu-desplegable-mobile">
+        <ul class="list-unstyled text-center m-0 py-3">
+          <li class="py-2">
+            <a href="index.html" class="text-white text-decoration-none fs-5"
+              >Inicio</a
+            >
+          </li>
+          <li class="py-2">
+            <a
+              href="institucional.html"
+              class="text-white text-decoration-none fs-5"
+              >Institucional</a
+            >
+          </li>
+          <li class="py-2">
+            <a href="contacto.html" class="text-white text-decoration-none fs-5"
+              >Contacto</a
+            >
+          </li>
+          <li id="link-login-movil" class="py-2">
+            <a href="login.html" class="btn btn-primary btn-md"
+              >Iniciar Sesion</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container py-5">
+      <section class="text-center">
+        <h2 class="mb-4 text-center" style="color: var(--color-h1-h2)">
+          Contacto
+        </h2>
+        <div class="card mx-auto shadow-sm" style="max-width: 500px">
+          <div class="card-body">
+            <p class="mb-3">
+              📍 Dirección: Av. San Lorenzo 123, Concordia, Entre Ríos
+            </p>
+            <p class="mb-3">📞 Teléfono: (0345) 123-4567</p>
+            <p class="mb-3">✉️ Email: contacto@veterinarialamary.com</p>
+            <p class="mb-0">
+              🕒 Horarios de atención: Lunes a Sábados de 9:00 a 20:00
+            </p>
+          </div>
+        </div>
+      </section>
+      <div class="container text-center py-4">
+        <button type="button" class="btn btn-primary btn-lg">
+          ¡Contactanos!
+        </button>
+      </div>
+    </main>
+
+    <footer>
+      <div class="d-flex gap-3 justify-content-center mt-2">
+        <img
+          src="assets/img/Icono facebook.png"
+          alt="Facebook de la peluquería"
+          width="32"
+          height="32"
+        />
+        <p>@La_maryVeterinaria</p>
+        <img
+          src="assets/img/icono isntagram.png"
+          alt="Instagram de la peluquería"
+          width="32"
+          height="32"
+        />
+        <p>@Vet.Lamary</p>
+      </div>
+      <p>&copy; 2026 - Trabajo Final Integrador</p>
+    </footer>
+  </body>
+</html>
