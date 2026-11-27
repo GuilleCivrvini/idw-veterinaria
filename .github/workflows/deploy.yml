@@ -1,0 +1,52 @@
+name: Deploy automatico
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Bajar el codigo
+        uses: actions/checkout@v5
+
+      - name: Instalar Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Instalar dependencias (Bootstrap)
+        run: npm ci --omit=dev
+
+      - name: Armar la carpeta que se publica (_site)
+        run: |
+          mkdir -p _site/node_modules/bootstrap
+          cp -r *.html _site/ 2>/dev/null || true
+          cp -r *.css _site/ 2>/dev/null || true
+          cp -r *.js _site/ 2>/dev/null || true
+          cp -r assets _site/ 2>/dev/null || true
+          cp -r node_modules/bootstrap/dist _site/node_modules/bootstrap/
+
+      - name: Subir artifact de Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Desplegar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
